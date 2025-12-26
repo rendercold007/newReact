@@ -1,10 +1,19 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
-import './index.css'
+ 
 import App from './App.jsx'
 
+function Mycode(){
+    return(
+      <div>
+        <h1>Hey this is my code</h1>
+      </div>
+    )
+}
+
 createRoot(document.getElementById('root')).render(
-  <StrictMode>
+    <div>
+    <Mycode />
     <App />
-  </StrictMode>,
+</div>
 )
